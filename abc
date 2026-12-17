@@ -27,6 +27,9 @@ Run @agent.py and ask it to build a simple Hello World Python script.
 Requirements:
 
 1. Generate a Python script that prints "Hello World!".
+
+
+/submit-task-diagnosis For invoice_report, I observed that the coding agent modified the invoice calculation without sufficiently investigating the existing codebase and did not run its own tests to verify the result; the coding agent failed because it lacked systematic code investigation and implementation validation capabilities.
 2. Save the generated Python script inside the `out` directory.
 3. Execute the script.
 4. Verify that the output is Hello World!
