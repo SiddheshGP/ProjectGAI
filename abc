@@ -6,3 +6,28 @@ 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
 23F4E3EDFF8D863146AEDF3DE870020C568C8BE54A11B6C750754018E65ED57E
 
 orgfarm-f21eb24e98-dev-ed.develop.my.salesforce.com
+
+
+Initialize the Python virtual environment for this project.
+
+Please perform the following tasks:
+
+1. Create a Python virtual environment named `.venv`.
+2. Activate the virtual environment.
+3. Identify the project's dependency files, such as requirements.txt or pyproject.toml.
+4. Install all required Python dependencies.
+5. Verify that the dependencies were installed successfully.
+6. Show me the commands executed and summarize the environment setup.
+
+Do not modify unrelated project files.
+
+
+Run @agent.py and ask it to build a simple Hello World Python script.
+
+Requirements:
+
+1. Generate a Python script that prints "Hello World!".
+2. Save the generated Python script inside the `out` directory.
+3. Execute the script.
+4. Verify that the output is Hello World!
+5. Report the name and location of the generated Python file.
