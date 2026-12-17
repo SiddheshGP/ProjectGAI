@@ -93,6 +93,52 @@ STRICT RULES:
 
 Focus on understanding WHY the coding agent failed, not merely describing the hidden test assertion failures.
 
+-----------------------------------------------------;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+I want to optimize the coding agent defined in @agent.py based on the failure analysis from the previous tasks.
+
+Please inspect:
+- @agent.py
+- The latest evaluation results under @runs/
+- The failed task trajectories and reproduction results from the baseline run.
+- The capability gaps identified during manual and automated trajectory analysis.
+
+Your objective is to improve the coding agent so that it reliably passes at least 4 out of 5 evaluation tasks.
+
+Optimization requirements:
+
+1. Review the existing system instructions and available tools in agent.py.
+2. Identify the root causes and recurring capability gaps from the trajectory analysis.
+3. Improve the agent's system instructions to encourage:
+   - Understanding the task requirements before implementation.
+   - Exploring the codebase and locating relevant source files.
+   - Inspecting existing implementations and dependencies.
+   - Creating a structured implementation plan.
+   - Making targeted and evidence-based code changes.
+   - Running relevant tests and validating the implementation.
+   - Investigating errors and recovering from failed attempts.
+   - Verifying results before reporting task completion.
+4. Improve or add tools only where necessary to address demonstrated capability gaps.
+5. Preserve the existing evaluation harness and its expected interfaces.
+6. Avoid unnecessary changes to unrelated functionality.
+
+IMPORTANT GENERALIZATION REQUIREMENTS:
+
+- Do not hardcode task IDs, task names, expected answers or test-specific conditions.
+- Do not introduce special-case logic for individual evaluation tasks.
+- Do not inspect hidden test answers to construct solutions.
+- Do not bypass evaluation assertions.
+- Build reusable capabilities that work across different coding tasks.
+
+IMPLEMENTATION APPROACH:
+
+- First explain the proposed improvements and why they address the observed failures.
+- Then implement targeted changes in agent.py.
+- Show me a summary of the modifications.
+- Do not modify eval.py, hidden tests, evaluation criteria or baseline results.
+
+After implementing the improvements, I will run the evaluation harness to measure performance.
+
 
 
 
