@@ -63,6 +63,36 @@ STRICT RESTRICTIONS:
 
 Return your findings as a structured analysis in the CLI conversation only.
 
+/////////////////////////////////////////////////////////
+I have manually diagnosed one failed task. Now perform a comprehensive diagnosis-only analysis of all the remaining failed tasks in @runs/20261217_103000/ for the coding agent defined in @agent.py.
+
+Use the following approach:
+
+1. Identify all failed tasks from the evaluation results in this run.
+2. Exclude invoice_report because it was already manually diagnosed.
+3. Fan out independent subagents to investigate each remaining failed task in parallel, if supported.
+4. For each failed task:
+   - Inspect its trajectory.evalset.json.
+   - Analyze the agent's tool calls and decisions chronologically.
+   - Identify where the agent made an incorrect decision or skipped an important step.
+   - Execute the task's repro.sh script when available to understand the failing assertions and gather additional evidence.
+   - Distinguish the code-level failure from the underlying agent capability gap.
+5. Identify the specific missing capabilities or incorrect behaviours responsible for each failure.
+6. Consolidate the findings and identify recurring weaknesses across all investigated tasks.
+7. Recommend which agent capabilities should be improved in the next optimization phase.
+
+STRICT RULES:
+- This is a diagnosis-only investigation.
+- Do not edit agent.py.
+- Do not edit any other source files.
+- Do not modify evaluation results or trajectory files.
+- Do not implement fixes or optimization changes.
+- Do not create or modify project files.
+- Running existing repro.sh scripts is permitted for diagnosis.
+- Return your complete findings in the CLI conversation only.
+
+Focus on understanding WHY the coding agent failed, not merely describing the hidden test assertion failures.
+
 
 
 
